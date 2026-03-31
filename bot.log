@@ -1,0 +1,5 @@
+INFO:aiogram.dispatcher:Start polling
+INFO:aiogram.dispatcher:Run polling for bot @uc_markett_bot id=8565665760 - 'UC MARKET'
+INFO:aiogram.event:Update id=727025848 is handled. Duration 398 ms by bot id=8565665760
+INFO:aiogram.event:Update id=727025849 is handled. Duration 137 ms by bot id=8565665760
+INFO:aiogram.event:Update id=727025850 is handled. Duration 139 ms by bot id=8565665760
